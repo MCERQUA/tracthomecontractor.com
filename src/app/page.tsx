@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
@@ -42,6 +43,10 @@ const homeFAQs = [
       "Nearly always, yes. Garage-to-living-space conversions and additions almost always require a building permit, especially when plumbing, electrical, or egress windows are involved. We handle the permitting process as part of every project.",
   },
 ];
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://tracthomecontractor.com/" },
+};
 
 export default function HomePage() {
   return (
