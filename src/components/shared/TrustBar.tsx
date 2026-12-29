@@ -1,8 +1,8 @@
 import { ShieldCheck, HardHat, MapPinned, BadgeCheck } from "lucide-react";
 
 const items = [
-  { icon: ShieldCheck, label: "Licensed & Insured" },
-  { icon: HardHat, label: "20+ Years Contractor Experience" },
+  { icon: ShieldCheck, label: "Itemized Written Estimates" },
+  { icon: HardHat, label: "A Real Project Lead" },
   { icon: MapPinned, label: "Serving Homeowners Nationwide" },
   { icon: BadgeCheck, label: "Free, No-Obligation Estimates" },
 ];

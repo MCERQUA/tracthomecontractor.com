@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!service) return {};
   return {
     title: service.name,
-    description: `${service.summary} Licensed, insured, and free on-site estimates from ${site.businessName}.`,
+    description: `${service.summary} Free on-site estimates from ${site.businessName}.`,
   };
 }
 

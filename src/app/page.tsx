@@ -20,7 +20,7 @@ const homeFAQs = [
   {
     question: "Do you work outside my state?",
     answer:
-      "Yes — we're licensed to serve homeowners nationwide. Coverage and crew availability vary by region, so the fastest way to confirm timing for your address is to request a free quote.",
+      "Yes — we serve homeowners nationwide. Coverage and crew availability vary by region, so the fastest way to confirm timing for your address is to request a free quote.",
   },
   {
     question: "Is a home addition cheaper than buying a bigger house?",

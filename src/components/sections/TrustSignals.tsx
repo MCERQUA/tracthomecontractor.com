@@ -5,8 +5,8 @@ import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChi
 const signals = [
   {
     icon: ShieldCheck,
-    title: "Licensed & Insured",
-    text: "Every project is backed by full licensing and insurance coverage &mdash; verified before crews step on site.",
+    title: "Production Home Specialists",
+    text: "Additions, remodels, garage conversions, and structural repair inside repeated production floor plans.",
   },
   {
     icon: FileCheck,
@@ -21,7 +21,7 @@ const signals = [
   {
     icon: DollarSign,
     title: "Backed by Contractors Choice Agency",
-    text: "20+ years of former-contractor experience behind every estimate we write.",
+    text: "Free, no-obligation estimates.",
   },
 ];
 

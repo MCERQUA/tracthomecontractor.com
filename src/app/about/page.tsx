@@ -22,8 +22,8 @@ const values = [
   },
   {
     icon: ShieldCheck,
-    title: "Licensed & Insured, Every Job",
-    text: "Every project runs under full licensing and insurance coverage, verified before crews step on site &mdash; no exceptions.",
+    title: "One Point of Contact",
+    text: "A single project lead through completion.",
   },
   {
     icon: Handshake,
@@ -53,8 +53,7 @@ export default function AboutPage() {
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
               {site.businessName} exists to fill that gap. We're backed by Contractors Choice
-              Agency, bringing over 20 years of former-contractor experience to every estimate we
-              write, and we specialize specifically in the construction patterns, framing systems,
+              Agency, and we specialize specifically in the construction patterns, framing systems,
               and finish packages used in production-built homes &mdash; not general remodeling with
               a tract-home job mixed in.
             </p>
@@ -95,7 +94,7 @@ export default function AboutPage() {
           <FadeIn>
             <h2 className="text-3xl md:text-5xl font-heading font-bold">Serving Homeowners Nationwide</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              We're licensed to take on projects across the country. Crew availability and start
+              We take on projects across the country. Crew availability and start
               dates vary by region &mdash; the fastest way to confirm timing for your address is a
               free quote request.
             </p>

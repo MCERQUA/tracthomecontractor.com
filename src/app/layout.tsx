@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.businessName}`,
   },
   description:
-    "Licensed general contractor specializing in production and tract-built homes: additions, kitchen & bath remodels, garage conversions, foundation repair, and post-warranty work. Free quotes nationwide.",
+    "General contractor specializing in production and tract-built homes: additions, kitchen & bath remodels, garage conversions, foundation repair, and post-warranty work. Free quotes nationwide.",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: site.businessName,
     title: `${site.businessName} — Renovations, Additions & Repair for Tract-Built Homes`,
     description:
-      "Licensed general contractor specializing in production and tract-built homes: additions, remodels, garage conversions, foundation repair, and post-warranty work.",
+      "General contractor specializing in production and tract-built homes: additions, remodels, garage conversions, foundation repair, and post-warranty work.",
     images: [
       {
         url: "/images/hero-home-addition.jpg",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.businessName} — Renovations, Additions & Repair for Tract-Built Homes`,
     description:
-      "Licensed general contractor specializing in production and tract-built homes: additions, remodels, garage conversions, foundation repair, and post-warranty work.",
+      "General contractor specializing in production and tract-built homes: additions, remodels, garage conversions, foundation repair, and post-warranty work.",
     images: ["/images/hero-home-addition.jpg"],
   },
   robots: {
